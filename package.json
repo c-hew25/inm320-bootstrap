@@ -1,0 +1,16 @@
+{
+  "name": "inm320-bootstrap",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "lite-server --baseDir=\"fun\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "private",
+  "private": true,
+  "description": "",
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
